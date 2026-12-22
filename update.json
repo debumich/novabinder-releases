@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T19:07:52Z",
+  "generated": "2026-12-22T20:12:13Z",
   "releases": [
+    {
+      "version": "0.6.6",
+      "tag": "v0.6.6",
+      "title": "Nova Binder 0.6.6",
+      "date": "2026-12-22",
+      "notes": "- Сокращения по пробелу вставляются вместе с завершающим пробелом. Убраны паузы между удалением букв и отдельный ввод пробела.\n- Если код виден слева от курсора, при подстановке ответа мышь остаётся на месте. После быстрой очистки строки в том же обращении можно снова набрать сокращение.\n- Перед заменой проверяются окно игры, выбранное обращение и актуальность ввода. Закрытие игрового чата отменяет ожидающую подстановку. Пробел ничего не отправляет.\n- Биндер отличает поле ответа от широкой тени под панелью на тёмном фоне. Проверка строки для сокращений больше не ждёт распознавания названий кнопок.\n- После возврата в GTA первый щелчок по строке можно сделать во время открытия диалога. Если разметка ещё сдвигается, биндер перепроверит её без четырёхсекундной паузы.\n- При поиске кнопок в настройках список остаётся рядом с кнопкой добавления, даже если страница сдвинулась.\n",
+      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.6.6",
+      "installer": {
+        "name": "NovaBinder.exe",
+        "size": 115264514,
+        "sha256": "1267af5aecc1ee1b22e17026e1c25d2caff7b827881c9966a67c017b4680cbd9",
+        "urls": [
+          "https://github.com/debumich/novabinder-releases/releases/download/v0.6.6/NovaBinder.exe"
+        ]
+      }
+    },
     {
       "version": "0.6.5",
       "tag": "v0.6.5",
@@ -225,23 +241,7 @@
           "https://github.com/debumich/novabinder-releases/releases/download/v0.5.13/NovaBinder.exe"
         ]
       }
-    },
-    {
-      "version": "0.5.12",
-      "tag": "v0.5.12",
-      "title": "Nova Binder 0.5.12",
-      "date": "2026-11-02",
-      "notes": "- Иконка окна настроек повторно назначается после каждого показа.\n- Исправлено отображение значка Nova Binder на панели задач после установки обновления.\n",
-      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.5.12",
-      "installer": {
-        "name": "NovaBinder.exe",
-        "size": 115134375,
-        "sha256": "cf9c1bdb1e590e0ab10fabdfb9d103963929abfe6882e94083163751577e83fd",
-        "urls": [
-          "https://github.com/debumich/novabinder-releases/releases/download/v0.5.12/NovaBinder.exe"
-        ]
-      }
     }
   ],
-  "signature": "2c60c871021f107625526ab347faca06a1324b42b99888d2fd07276ec887b1b01b934eb2a288c61c4058196ba1b262ec5ab0bb62d21e345e1d7918690dc9c703"
+  "signature": "695c8b9d1a4adb42847ec9106ddf0f318ecfd155d92fd154a4a5b51ad11e85f9e01359528ae4eb517e2f18c50e68827d675c0351ba1a8f1826671f2c9fa7d80a"
 }
