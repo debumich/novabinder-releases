@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T12:41:37Z",
+  "generated": "2026-12-22T13:07:45Z",
   "releases": [
+    {
+      "version": "0.6.3",
+      "tag": "v0.6.3",
+      "title": "Nova Binder 0.6.3",
+      "date": "2026-12-22",
+      "notes": "- Исправлено ложное предупреждение о черновике, когда игровая стрелка закрывала пустое поле ответа.\n- Биндер проверяет поле до наведения и повторно перед вставкой. Набранный текст защищён.\n- Уведомления биндера больше не перекрывают номер обращения при повторном нажатии.\n- Исправлен поиск поля ответа в боковых раскладках, на весь экран и при малом масштабе интерфейса.\n",
+      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.6.3",
+      "installer": {
+        "name": "NovaBinder.exe",
+        "size": 115258089,
+        "sha256": "8152a8431b8841298b62ece88113cbfa6bf7b5dd52cc43e313eed9b3a017ba5a",
+        "urls": [
+          "https://github.com/debumich/novabinder-releases/releases/download/v0.6.3/NovaBinder.exe"
+        ]
+      }
+    },
     {
       "version": "0.6.2",
       "tag": "v0.6.2",
@@ -225,23 +241,7 @@
           "https://github.com/debumich/novabinder-releases/releases/download/v0.5.10/NovaBinder.exe"
         ]
       }
-    },
-    {
-      "version": "0.5.9",
-      "tag": "v0.5.9",
-      "title": "Nova Binder 0.5.9",
-      "date": "2026-11-01",
-      "notes": "- Поиск команд остаётся открытым при нажатии на поле ввода.\n- Полоса команд и наказаний соответствует ширине поля чата на 2K-мониторах.\n- Окно ввода команды можно перемещать, а настройки стиля кнопок находятся рядом с доской кнопок.\n",
-      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.5.9",
-      "installer": {
-        "name": "NovaBinder.exe",
-        "size": 115119631,
-        "sha256": "cd32626746086044d21667a2969b068d07baa4ec05081b7ecfe62c1ba61f3567",
-        "urls": [
-          "https://github.com/debumich/novabinder-releases/releases/download/v0.5.9/NovaBinder.exe"
-        ]
-      }
     }
   ],
-  "signature": "1bbfc41e0e28c0500e433d0bc5c2c273d63b07cb89e559c8acd8915bb32027aa044df76fcabdc6d05f75e63fa000dca9123b43925a226eba09809988f7f8570c"
+  "signature": "f9c29c7ea6cb6c736e9d503037701abbd317f6e1ebbe9e8b5cf82cbed3dff330074ddb0116c9aecf30d185b20c998ac107d95d6fd74f5be43edc2873244c5f02"
 }
