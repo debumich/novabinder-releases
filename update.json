@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T11:58:28Z",
+  "generated": "2026-12-22T12:41:37Z",
   "releases": [
+    {
+      "version": "0.6.2",
+      "tag": "v0.6.2",
+      "title": "Nova Binder 0.6.2",
+      "date": "2026-12-22",
+      "notes": "- Подсветка и текст предпросмотра сверяются с положением курсора, если Windows пропустила наведение. Отдельная всплывающая подсказка больше не перекрывает панель.\n- При изменении ширины панели и переходе между кнопками используется меньше перерисовок. Пока открыт диалог, биндер проверяет меньшую область экрана и повторно использует графические буферы.\n- Перед вставкой и отправкой биндер проверяет номер обращения и поле ответа. Если игрок сменился, поле закрыто или в нём уже есть черновик, действие останавливается.\n- В новой панели один ответ вставляется и отправляется только один раз. При задержке игры повторной вставки и второго Enter нет. Сайты из заметок загружаются только при открытии.\n",
+      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.6.2",
+      "installer": {
+        "name": "NovaBinder.exe",
+        "size": 115256792,
+        "sha256": "0367fe6b4b1bcefb7b3a70639efe87176b2564b6039ac981aec32d0784ce8d63",
+        "urls": [
+          "https://github.com/debumich/novabinder-releases/releases/download/v0.6.2/NovaBinder.exe"
+        ]
+      }
+    },
     {
       "version": "0.6.1",
       "tag": "v0.6.1",
@@ -225,23 +241,7 @@
           "https://github.com/debumich/novabinder-releases/releases/download/v0.5.9/NovaBinder.exe"
         ]
       }
-    },
-    {
-      "version": "0.5.8",
-      "tag": "v0.5.8",
-      "title": "Nova Binder 0.5.8",
-      "date": "2026-10-31",
-      "notes": "- Подсказки команд остаются актуальными при редактировании строки и возвращаются после Alt+Tab.\n- Полоса команд и наказаний в чате теперь не шире поля ввода, в том числе на 2K-мониторах.\n",
-      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.5.8",
-      "installer": {
-        "name": "NovaBinder.exe",
-        "size": 115119319,
-        "sha256": "db328dd0a98c718e2e96043aea891c42bd3ceba05c0e5de812ad34f4beb5dc9d",
-        "urls": [
-          "https://github.com/debumich/novabinder-releases/releases/download/v0.5.8/NovaBinder.exe"
-        ]
-      }
     }
   ],
-  "signature": "6d4d1e436060e145b0a58230f44775d0ca31df980e7d0f4062cc9402a2f5cec5d5522c71a307a6776e510da195de9c03568ff41e0a8c5dc2ca2e80c76b80c90c"
+  "signature": "1bbfc41e0e28c0500e433d0bc5c2c273d63b07cb89e559c8acd8915bb32027aa044df76fcabdc6d05f75e63fa000dca9123b43925a226eba09809988f7f8570c"
 }
