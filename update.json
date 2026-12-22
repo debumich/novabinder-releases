@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T11:30:46Z",
+  "generated": "2026-12-22T11:58:28Z",
   "releases": [
+    {
+      "version": "0.6.1",
+      "tag": "v0.6.1",
+      "title": "Nova Binder 0.6.1",
+      "date": "2026-12-22",
+      "notes": "- Панель быстрее появляется при выборе обращения и скрывается при возврате к списку. Краткое перекрытие уведомлением проверяется повторно.\n- При перетаскивании и смене вкладки биндер сохраняет положение и выбранную группу после паузы. Посещённые группы открываются без повторной сборки кнопок.\n- У ответа внизу видны текст и режим отправки, у команды выделены её название, аргументы и пояснение. Длинный текст можно прокручивать.\n- В настройках убраны постоянная анимация и лишние перерисовки. Распознавание подписей не повторяется, если область на новом кадре совпадает с предыдущей.\n",
+      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.6.1",
+      "installer": {
+        "name": "NovaBinder.exe",
+        "size": 115306601,
+        "sha256": "37c273b6973e98449762b1d2fb867cc020a06a53318c3f0b2e32e098fb6a4156",
+        "urls": [
+          "https://github.com/debumich/novabinder-releases/releases/download/v0.6.1/NovaBinder.exe"
+        ]
+      }
+    },
     {
       "version": "0.6.0",
       "tag": "v0.6.0",
@@ -225,23 +241,7 @@
           "https://github.com/debumich/novabinder-releases/releases/download/v0.5.8/NovaBinder.exe"
         ]
       }
-    },
-    {
-      "version": "0.5.7",
-      "tag": "v0.5.7",
-      "title": "Nova Binder 0.5.7",
-      "date": "2026-10-31",
-      "notes": "- Исправлено положение подсказок команд под кнопками чата, в том числе при выборе своего места.\n- Добавление и удаление наказаний стало плавнее, без скачков в конце анимации.\n- Значок Nova Binder стабильнее отображается на панели задач Windows.\n",
-      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.5.7",
-      "installer": {
-        "name": "NovaBinder.exe",
-        "size": 115138732,
-        "sha256": "7defa2e161952046c199c1b8b5ca740d9260422c9326d85790343f6d3acebc67",
-        "urls": [
-          "https://github.com/debumich/novabinder-releases/releases/download/v0.5.7/NovaBinder.exe"
-        ]
-      }
     }
   ],
-  "signature": "a753c42f8c6656e814a250f6f8cf3f9c34af170ead37cf9a000c686ec7f0b6618a6d3500219b9e24b77539b49e266a1cc99e225de527c303b4e76e86901b6a05"
+  "signature": "6d4d1e436060e145b0a58230f44775d0ca31df980e7d0f4062cc9402a2f5cec5d5522c71a307a6776e510da195de9c03568ff41e0a8c5dc2ca2e80c76b80c90c"
 }
