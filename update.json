@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T10:41:11Z",
+  "generated": "2026-12-22T10:54:18Z",
   "releases": [
+    {
+      "version": "0.5.21",
+      "tag": "v0.5.21",
+      "title": "Nova Binder 0.5.21",
+      "date": "2026-12-22",
+      "notes": "- Панель ответов больше не меняет порядок окон Discord и NVIDIA поверх игры каждые 0,4 секунды.\n- Если игру или панель действительно перекрыло другое окно, биндер по-прежнему восстанавливает панель.\n- Для показа только при открытом диалоге выберите «Панель», «Быстрые ответы», затем «В переписке».\n",
+      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.5.21",
+      "installer": {
+        "name": "NovaBinder.exe",
+        "size": 115313552,
+        "sha256": "34db010ef36e1c0a3dd0ce6826532d12e8bf338a6a57a7d81fc2312bfe595aaf",
+        "urls": [
+          "https://github.com/debumich/novabinder-releases/releases/download/v0.5.21/NovaBinder.exe"
+        ]
+      }
+    },
     {
       "version": "0.5.20",
       "tag": "v0.5.20",
@@ -225,23 +241,7 @@
           "https://github.com/debumich/novabinder-releases/releases/download/v0.5.6/NovaBinder.exe"
         ]
       }
-    },
-    {
-      "version": "0.5.5",
-      "tag": "v0.5.5",
-      "title": "Nova Binder 0.5.5",
-      "date": "2026-10-26",
-      "notes": "- Исправлены пустые поля со стрелками. В 0.5.4 в настройках у полей с числом, например в «Задержках», пропадали цифры: сборка подхватила свежую версию библиотеки Qt, где такое поле сжималось до одного пикселя. Теперь место под число задаётся самой программой, а версия библиотеки в сборке закреплена. Значения в настройках не менялись.\n",
-      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.5.5",
-      "installer": {
-        "name": "NovaBinder.exe",
-        "size": 115134984,
-        "sha256": "3787abed03e43723655f35c8f1f28915859afefd30d1e90c0374b5f2c372698d",
-        "urls": [
-          "https://github.com/debumich/novabinder-releases/releases/download/v0.5.5/NovaBinder.exe"
-        ]
-      }
     }
   ],
-  "signature": "37e30f34dd25e69f71d1a335b4f6b00910a771192c304a456f9b067e4b4fae97665f91aee8d9ef2c634a94b0cc270d40ab32a64723231bcc64654714b378560c"
+  "signature": "89c627ce20e1b420ff94a369526cb43cf5ba7eec0c63b1b2e55344bf11f9cb13df49796a0f7e185410757274d805127cff972c95a2229d8f2b3a4dbcc7f04003"
 }
