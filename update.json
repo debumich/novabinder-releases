@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T10:54:18Z",
+  "generated": "2026-12-22T11:30:46Z",
   "releases": [
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "title": "Nova Binder 0.6.0",
+      "date": "2026-12-22",
+      "notes": "- У кнопок ответов появился постоянный предпросмотр. При наведении видно текст и связанные действия.\n- Ширину панели, размер кнопок и текста можно настроить шестерёнкой прямо в игре.\n- Открытое обращение проверяется по вкладке, кнопке закрытия и границе поля ответа. Краткое уведомление Windows больше не сбрасывает диалог, при потере фокуса ввод отменяется.\n- При переносе игры на другой монитор биндер заново находит строку ответа и подгоняет панель.\n- Настройки быстрых ответов собраны в одном месте. Существующие группы, ответы и клавиши сохраняются.\n",
+      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.6.0",
+      "installer": {
+        "name": "NovaBinder.exe",
+        "size": 115228165,
+        "sha256": "46740f00d5e19a00112fb9f03853a7d55532b90aa020e6c642c7cf0560f70cda",
+        "urls": [
+          "https://github.com/debumich/novabinder-releases/releases/download/v0.6.0/NovaBinder.exe"
+        ]
+      }
+    },
     {
       "version": "0.5.21",
       "tag": "v0.5.21",
@@ -225,23 +241,7 @@
           "https://github.com/debumich/novabinder-releases/releases/download/v0.5.7/NovaBinder.exe"
         ]
       }
-    },
-    {
-      "version": "0.5.6",
-      "tag": "v0.5.6",
-      "title": "Nova Binder 0.5.6",
-      "date": "2026-10-30",
-      "notes": "- Команды после входа. Теперь можно выбрать любую команду из раздела «Команды», в том числе свою. Если ей нужны параметры, биндер заранее попросит их ввести; готовая команда отобразится в списке и отправится после входа автоматически.\n- Для /templeader номер организации вводится цифрами. Значения из старых профилей переносятся, если они числовые.\n- Поиск по настройкам. Удалена подсказка о клавишах, сообщение «Ничего не найдено» расположено по центру.\n- Уточнены пояснения к подтверждению команд для media и лидеров.\n",
-      "page": "https://github.com/debumich/novabinder-releases/releases/tag/v0.5.6",
-      "installer": {
-        "name": "NovaBinder.exe",
-        "size": 115116503,
-        "sha256": "3f441a40783cef786869effe3bdc156e70c3b576a5ebacacf09db60e3b908172",
-        "urls": [
-          "https://github.com/debumich/novabinder-releases/releases/download/v0.5.6/NovaBinder.exe"
-        ]
-      }
     }
   ],
-  "signature": "89c627ce20e1b420ff94a369526cb43cf5ba7eec0c63b1b2e55344bf11f9cb13df49796a0f7e185410757274d805127cff972c95a2229d8f2b3a4dbcc7f04003"
+  "signature": "a753c42f8c6656e814a250f6f8cf3f9c34af170ead37cf9a000c686ec7f0b6618a6d3500219b9e24b77539b49e266a1cc99e225de527c303b4e76e86901b6a05"
 }
